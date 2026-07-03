@@ -1,0 +1,142 @@
+10:27:45 | INFO    | Detected 50 total pages on the site.
+10:27:45 | INFO    | Scraping page 1 (https://books.toscrape.com/catalogue/page-1.html)
+10:27:47 | INFO    | Scraping page 2 (https://books.toscrape.com/catalogue/page-2.html)
+10:27:48 | INFO    | Scraping page 3 (https://books.toscrape.com/catalogue/page-3.html)
+10:27:49 | INFO    | Scraping page 4 (https://books.toscrape.com/catalogue/page-4.html)
+10:27:50 | INFO    | Scraping page 5 (https://books.toscrape.com/catalogue/page-5.html)
+10:27:50 | INFO    | Scraping page 6 (https://books.toscrape.com/catalogue/page-6.html)
+10:27:51 | INFO    | Scraping page 7 (https://books.toscrape.com/catalogue/page-7.html)
+10:27:52 | INFO    | Scraping page 8 (https://books.toscrape.com/catalogue/page-8.html)
+10:27:53 | INFO    | Scraping page 9 (https://books.toscrape.com/catalogue/page-9.html)
+10:27:54 | INFO    | Scraping page 10 (https://books.toscrape.com/catalogue/page-10.html)
+10:27:55 | INFO    | Scraping page 11 (https://books.toscrape.com/catalogue/page-11.html)
+10:27:56 | INFO    | Scraping page 12 (https://books.toscrape.com/catalogue/page-12.html)
+10:27:57 | INFO    | Scraping page 13 (https://books.toscrape.com/catalogue/page-13.html)
+10:27:59 | INFO    | Scraping page 14 (https://books.toscrape.com/catalogue/page-14.html)
+10:28:00 | INFO    | Scraping page 15 (https://books.toscrape.com/catalogue/page-15.html)
+10:28:01 | INFO    | Scraping page 16 (https://books.toscrape.com/catalogue/page-16.html)
+10:28:02 | INFO    | Scraping page 17 (https://books.toscrape.com/catalogue/page-17.html)
+10:28:03 | INFO    | Scraping page 18 (https://books.toscrape.com/catalogue/page-18.html)
+10:28:04 | INFO    | Scraping page 19 (https://books.toscrape.com/catalogue/page-19.html)
+10:28:05 | INFO    | Scraping page 20 (https://books.toscrape.com/catalogue/page-20.html)
+10:28:06 | INFO    | Scraping page 21 (https://books.toscrape.com/catalogue/page-21.html)
+10:28:07 | INFO    | Scraping page 22 (https://books.toscrape.com/catalogue/page-22.html)
+10:28:08 | INFO    | Scraping page 23 (https://books.toscrape.com/catalogue/page-23.html)
+10:28:09 | INFO    | Scraping page 24 (https://books.toscrape.com/catalogue/page-24.html)
+10:28:10 | INFO    | Scraping page 25 (https://books.toscrape.com/catalogue/page-25.html)
+10:28:11 | INFO    | Scraping page 26 (https://books.toscrape.com/catalogue/page-26.html)
+10:28:12 | INFO    | Scraping page 27 (https://books.toscrape.com/catalogue/page-27.html)
+10:28:14 | INFO    | Scraping page 28 (https://books.toscrape.com/catalogue/page-28.html)
+10:28:15 | INFO    | Scraping page 29 (https://books.toscrape.com/catalogue/page-29.html)
+10:28:16 | INFO    | Scraping page 30 (https://books.toscrape.com/catalogue/page-30.html)
+10:28:17 | INFO    | Scraping page 31 (https://books.toscrape.com/catalogue/page-31.html)
+10:28:18 | INFO    | Scraping page 32 (https://books.toscrape.com/catalogue/page-32.html)
+10:28:19 | INFO    | Scraping page 33 (https://books.toscrape.com/catalogue/page-33.html)
+10:28:20 | INFO    | Scraping page 34 (https://books.toscrape.com/catalogue/page-34.html)
+10:28:21 | INFO    | Scraping page 35 (https://books.toscrape.com/catalogue/page-35.html)
+10:28:22 | INFO    | Scraping page 36 (https://books.toscrape.com/catalogue/page-36.html)
+10:28:23 | INFO    | Scraping page 37 (https://books.toscrape.com/catalogue/page-37.html)
+10:28:24 | INFO    | Scraping page 38 (https://books.toscrape.com/catalogue/page-38.html)
+10:28:25 | INFO    | Scraping page 39 (https://books.toscrape.com/catalogue/page-39.html)
+10:28:26 | INFO    | Scraping page 40 (https://books.toscrape.com/catalogue/page-40.html)
+10:28:28 | INFO    | Scraping page 41 (https://books.toscrape.com/catalogue/page-41.html)
+10:28:29 | INFO    | Scraping page 42 (https://books.toscrape.com/catalogue/page-42.html)
+10:28:30 | INFO    | Scraping page 43 (https://books.toscrape.com/catalogue/page-43.html)
+10:28:31 | INFO    | Scraping page 44 (https://books.toscrape.com/catalogue/page-44.html)
+10:28:32 | INFO    | Scraping page 45 (https://books.toscrape.com/catalogue/page-45.html)
+10:28:33 | INFO    | Scraping page 46 (https://books.toscrape.com/catalogue/page-46.html)
+10:28:34 | INFO    | Scraping page 47 (https://books.toscrape.com/catalogue/page-47.html)
+10:28:36 | INFO    | Scraping page 48 (https://books.toscrape.com/catalogue/page-48.html)
+10:28:37 | INFO    | Scraping page 49 (https://books.toscrape.com/catalogue/page-49.html)
+10:28:38 | INFO    | Scraping page 50 (https://books.toscrape.com/catalogue/page-50.html)
+10:28:41 | INFO    | ============================================================
+10:28:41 | INFO    | SCRAPING COMPLETE
+10:28:41 | INFO    | ============================================================
+10:28:41 | INFO    | Total books scraped : 1000
+10:28:41 | INFO    | Average price       : £35.07
+10:28:41 | INFO    | Highest price       : £59.99
+10:28:41 | INFO    | Lowest price        : £10.00
+10:28:41 | INFO    | Books by rating:
+Rating (1-5)
+1    226
+2    196
+3    203
+4    179
+5    196
+10:28:41 | INFO    | Execution time      : 58.10 seconds
+10:28:41 | INFO    | Files saved:
+10:28:41 | INFO    |   [CSV] output\books_dataset_20260703_102839.csv
+10:28:41 | INFO    |   [JSON] output\books_dataset_20260703_102839.json
+10:28:41 | INFO    |   [XLSX] output\books_dataset_20260703_102839.xlsx
+10:28:41 | INFO    | Program finished successfully.
+10:34:13 | INFO    | Detected 50 total pages on the site.
+10:34:13 | INFO    | Scraping page 1 (https://books.toscrape.com/catalogue/page-1.html)
+10:34:15 | INFO    | Scraping page 2 (https://books.toscrape.com/catalogue/page-2.html)
+10:34:16 | INFO    | Scraping page 3 (https://books.toscrape.com/catalogue/page-3.html)
+10:34:17 | INFO    | Scraping page 4 (https://books.toscrape.com/catalogue/page-4.html)
+10:34:19 | INFO    | Scraping page 5 (https://books.toscrape.com/catalogue/page-5.html)
+10:34:20 | INFO    | Scraping page 6 (https://books.toscrape.com/catalogue/page-6.html)
+10:34:21 | INFO    | Scraping page 7 (https://books.toscrape.com/catalogue/page-7.html)
+10:34:23 | INFO    | Scraping page 8 (https://books.toscrape.com/catalogue/page-8.html)
+10:34:24 | INFO    | Scraping page 9 (https://books.toscrape.com/catalogue/page-9.html)
+10:34:25 | INFO    | Scraping page 10 (https://books.toscrape.com/catalogue/page-10.html)
+10:34:26 | INFO    | Scraping page 11 (https://books.toscrape.com/catalogue/page-11.html)
+10:34:27 | INFO    | Scraping page 12 (https://books.toscrape.com/catalogue/page-12.html)
+10:34:28 | INFO    | Scraping page 13 (https://books.toscrape.com/catalogue/page-13.html)
+10:34:29 | INFO    | Scraping page 14 (https://books.toscrape.com/catalogue/page-14.html)
+10:34:30 | INFO    | Scraping page 15 (https://books.toscrape.com/catalogue/page-15.html)
+10:34:32 | INFO    | Scraping page 16 (https://books.toscrape.com/catalogue/page-16.html)
+10:34:33 | INFO    | Scraping page 17 (https://books.toscrape.com/catalogue/page-17.html)
+10:34:34 | INFO    | Scraping page 18 (https://books.toscrape.com/catalogue/page-18.html)
+10:34:35 | INFO    | Scraping page 19 (https://books.toscrape.com/catalogue/page-19.html)
+10:34:36 | INFO    | Scraping page 20 (https://books.toscrape.com/catalogue/page-20.html)
+10:34:37 | INFO    | Scraping page 21 (https://books.toscrape.com/catalogue/page-21.html)
+10:34:38 | INFO    | Scraping page 22 (https://books.toscrape.com/catalogue/page-22.html)
+10:34:39 | INFO    | Scraping page 23 (https://books.toscrape.com/catalogue/page-23.html)
+10:34:40 | INFO    | Scraping page 24 (https://books.toscrape.com/catalogue/page-24.html)
+10:34:40 | INFO    | Scraping page 25 (https://books.toscrape.com/catalogue/page-25.html)
+10:34:42 | INFO    | Scraping page 26 (https://books.toscrape.com/catalogue/page-26.html)
+10:34:42 | INFO    | Scraping page 27 (https://books.toscrape.com/catalogue/page-27.html)
+10:34:43 | INFO    | Scraping page 28 (https://books.toscrape.com/catalogue/page-28.html)
+10:34:44 | INFO    | Scraping page 29 (https://books.toscrape.com/catalogue/page-29.html)
+10:34:45 | INFO    | Scraping page 30 (https://books.toscrape.com/catalogue/page-30.html)
+10:34:46 | INFO    | Scraping page 31 (https://books.toscrape.com/catalogue/page-31.html)
+10:34:47 | INFO    | Scraping page 32 (https://books.toscrape.com/catalogue/page-32.html)
+10:34:48 | INFO    | Scraping page 33 (https://books.toscrape.com/catalogue/page-33.html)
+10:34:49 | INFO    | Scraping page 34 (https://books.toscrape.com/catalogue/page-34.html)
+10:34:50 | INFO    | Scraping page 35 (https://books.toscrape.com/catalogue/page-35.html)
+10:34:51 | INFO    | Scraping page 36 (https://books.toscrape.com/catalogue/page-36.html)
+10:34:52 | INFO    | Scraping page 37 (https://books.toscrape.com/catalogue/page-37.html)
+10:34:54 | INFO    | Scraping page 38 (https://books.toscrape.com/catalogue/page-38.html)
+10:34:55 | INFO    | Scraping page 39 (https://books.toscrape.com/catalogue/page-39.html)
+10:34:55 | INFO    | Scraping page 40 (https://books.toscrape.com/catalogue/page-40.html)
+10:34:56 | INFO    | Scraping page 41 (https://books.toscrape.com/catalogue/page-41.html)
+10:34:57 | INFO    | Scraping page 42 (https://books.toscrape.com/catalogue/page-42.html)
+10:34:58 | INFO    | Scraping page 43 (https://books.toscrape.com/catalogue/page-43.html)
+10:34:58 | INFO    | Scraping page 44 (https://books.toscrape.com/catalogue/page-44.html)
+10:34:59 | INFO    | Scraping page 45 (https://books.toscrape.com/catalogue/page-45.html)
+10:35:00 | INFO    | Scraping page 46 (https://books.toscrape.com/catalogue/page-46.html)
+10:35:01 | INFO    | Scraping page 47 (https://books.toscrape.com/catalogue/page-47.html)
+10:35:02 | INFO    | Scraping page 48 (https://books.toscrape.com/catalogue/page-48.html)
+10:35:03 | INFO    | Scraping page 49 (https://books.toscrape.com/catalogue/page-49.html)
+10:35:03 | INFO    | Scraping page 50 (https://books.toscrape.com/catalogue/page-50.html)
+10:35:05 | INFO    | ============================================================
+10:35:05 | INFO    | SCRAPING COMPLETE
+10:35:05 | INFO    | ============================================================
+10:35:05 | INFO    | Total books scraped : 1000
+10:35:05 | INFO    | Average price       : £35.07
+10:35:05 | INFO    | Highest price       : £59.99
+10:35:05 | INFO    | Lowest price        : £10.00
+10:35:05 | INFO    | Books by rating:
+Rating (1-5)
+1    226
+2    196
+3    203
+4    179
+5    196
+10:35:05 | INFO    | Execution time      : 54.73 seconds
+10:35:05 | INFO    | Files saved:
+10:35:05 | INFO    |   [CSV] output\books_dataset_20260703_103505.csv
+10:35:05 | INFO    |   [JSON] output\books_dataset_20260703_103505.json
+10:35:05 | INFO    |   [XLSX] output\books_dataset_20260703_103505.xlsx
+10:35:06 | INFO    | Program finished successfully.
